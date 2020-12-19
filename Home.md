@@ -1,6 +1,6 @@
 Welcome to the fzf-marks wiki!
 
-**Tip for @qaraluch**
+**Open a new tmux window in mark directory**
 
 Here is a script, contributed by @qaraluch, that spawns new tmux's window based on mark entries.
 
