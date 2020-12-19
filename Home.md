@@ -2,7 +2,7 @@ Welcome to the fzf-marks wiki!
 
 **Tip for @qaraluch**
 
-I'd like share with you guys little script that I use on a daily basis. It spawns new tmux's window based on mark entries. I hope someone find this useful. :eyes: :pray: :tada:
+Here is a script, contributed by @qaraluch, that spawns new tmux's window based on mark entries.
 
 ```bash
 #!/usr/bin/env bash
