@@ -2,7 +2,7 @@ Welcome to the fzf-marks wiki!
 
 **Open a new tmux window in mark directory**
 
-Here is a script, contributed by @qaraluch, that spawns new tmux's window based on mark entries.
+Here is a script, kindly contributed by @qaraluch, that spawns new tmux window based on mark entries.
 
 ```bash
 #!/usr/bin/env bash
